@@ -6,7 +6,7 @@ Une application pédagogique pour découvrir les 151 premiers Pokémon et, à te
 
 L'étape 1 est terminée : l'application charge les données des 151 Pokémon et les transforme dans un format adapté à l'interface. Les noms, types, capacités et descriptions sont en français ; les tailles et poids sont convertis en mètres et kilogrammes.
 
-L'étape 2 ajoute les cartes des 151 Pokémon, la recherche par nom ou numéro, le tri et les fiches détaillées. La composition d'une équipe, la persistance des données et la mise en conteneurs sont prévues pour la suite de la formation.
+L'étape 2 ajoute les cartes des 151 Pokémon, la recherche par nom ou numéro, le tri et les fiches détaillées. L'étape 3 permet de composer une équipe de six Pokémon maximum, sans doublon, et d'en consulter le résumé. L'équipe reste en mémoire pendant la session : sa sauvegarde est prévue à l'étape PHP.
 
 ## Lancer le projet
 
@@ -16,7 +16,7 @@ Si le réseau bloque les données distantes, une copie est disponible dans le do
 
 ## Tests
 
-Ouvre `tests.html` dans ton navigateur pour vérifier les étapes 1 et 2. Les tests de l'étape 3 concernent des fonctionnalités encore en cours de réalisation.
+Ouvre `tests.html` dans ton navigateur pour vérifier les étapes 1, 2 et 3.
 
 ## Organisation
 

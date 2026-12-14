@@ -102,6 +102,7 @@ function renderList(pokemons) {
   listStatus.textContent = pokemons.length === 0
     ? 'Aucun Pokémon ne correspond à votre recherche.'
     : '';
+  renderTeam();
 }
 
 /**
