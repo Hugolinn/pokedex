@@ -6,17 +6,17 @@ Une application pédagogique pour découvrir les 151 premiers Pokémon et, à te
 
 L'étape 1 est terminée : l'application charge les données des 151 Pokémon et les transforme dans un format adapté à l'interface. Les noms, types, capacités et descriptions sont en français ; les tailles et poids sont convertis en mètres et kilogrammes.
 
-Les étapes suivantes ajouteront la liste des Pokémon, la recherche, le tri, les fiches détaillées et la composition d'une équipe. La persistance des données et la mise en conteneurs sont prévues pour la suite de la formation.
+L'étape 2 ajoute les cartes des 151 Pokémon, la recherche par nom ou numéro, le tri et les fiches détaillées. La composition d'une équipe, la persistance des données et la mise en conteneurs sont prévues pour la suite de la formation.
 
 ## Lancer le projet
 
-Ouvre `index.html` dans ton navigateur. Une connexion Internet est nécessaire pour charger les données. À cette étape, la page indique le nombre de Pokémon chargés et affiche les informations de Carapuce.
+Ouvre `index.html` dans ton navigateur. Une connexion Internet est nécessaire pour charger les données. Clique sur une carte pour ouvrir la fiche d'un Pokémon.
 
 Si le réseau bloque les données distantes, une copie est disponible dans le dossier `data/`. Pour l'utiliser, suis les indications au début de `js/data.js` et lance le projet avec un serveur local.
 
 ## Tests
 
-Ouvre `tests.html` dans ton navigateur, puis sélectionne l'étape 1. Ses 15 tests vérifient les transformations et le chargement des données. Les tests des étapes suivantes concernent des fonctionnalités encore en cours de réalisation.
+Ouvre `tests.html` dans ton navigateur pour vérifier les étapes 1 et 2. Les tests de l'étape 3 concernent des fonctionnalités encore en cours de réalisation.
 
 ## Organisation
 
