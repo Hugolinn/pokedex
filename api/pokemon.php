@@ -6,6 +6,7 @@ require __DIR__ . '/../src/db.php';
 require __DIR__ . '/../src/json.php';
 require __DIR__ . '/../src/pokemon.php';
 
+// filter_var donne le nombre entier, ou false pour "abc", "1 OR 1=1"…
 $id = filter_var($_GET['id'] ?? null, FILTER_VALIDATE_INT);
 if ($id === false) {
     sendJson(['error' => 'Paramètre id manquant ou invalide.'], 400);

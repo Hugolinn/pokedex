@@ -6,6 +6,7 @@ require __DIR__ . '/src/db.php';
 
 $pageTitle = 'Mes équipes';
 
+// Une ligne par membre : les trois tables reliées par leurs clés.
 $sql = 'SELECT t.id, t.name, t.created_at, p.id AS pokemon_id, p.name AS pokemon_name
         FROM team t
         JOIN team_member m ON m.team_id = t.id
@@ -37,7 +38,7 @@ require __DIR__ . '/partials/header.php';
 <ul class="saved-teams">
   <?php foreach ($teams as $teamId => $team): ?>
     <li class="saved-team">
-      <h2 class="saved-team-name"><?= htmlspecialchars($team['name'], ENT_QUOTES, 'UTF-8') ?></h2>
+      <h2 class="saved-team-name"><?= htmlspecialchars($team['name']) ?></h2>
       <p class="saved-team-date">Enregistrée le <?= date('d/m/Y à H:i', strtotime($team['created_at'])) ?></p>
       <ul class="saved-team-members">
         <?php foreach ($team['members'] as $member): ?>
